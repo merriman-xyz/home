@@ -32,10 +32,10 @@ section{margin-top:1.35rem}
 h2{margin:0 0 .5rem;padding-bottom:.25rem;border-bottom:1px solid var(--accent-soft);color:var(--strong);font:600 1.2rem/1.25 "IBM Plex Serif",Georgia,serif}
 .summary{margin:0}
 article + article{margin-top:.9rem}
-/* Dates follow their title on the same line, not in a right-hand column:
-   PDF text extraction (and applicant-tracking parsers) read a column of
-   dates as a separate block, away from the roles they belong to. */
+/* Dates stay in text order after their title; the layout aligns them to the right. */
 .line{margin:0}
+.dated{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;column-gap:1rem}
+.dated>.when{margin-left:auto;text-align:right}
 .line .when{color:var(--muted);font-weight:400;font-variant-numeric:tabular-nums;white-space:nowrap}
 h3{margin:0;font-size:1.0625rem;line-height:1.4}
 h3 .org{font-weight:600;color:var(--strong)}
@@ -94,7 +94,7 @@ li::marker{color:var(--accent-soft)}
 
 <section>
 <h2>Professional Summary</h2>
-<p class="summary">I build fast interfaces for complex data and use AI coding agents with clear project instructions and hands-on review. At JPMorgan Chase, I led frontend development in the first year of an analytics workspace for server-side datasets of 100M+ rows.</p>
+<p class="summary">I build tools that make complex data easier to work with. At JPMorgan Chase, I built and expanded the frontend of an analytics workspace for server-side datasets of 100M+ rows. I used AI coding agents on the workspace and wrote project instructions and UI standards for them.</p>
 </section>
 
 <section>
@@ -102,19 +102,19 @@ li::marker{color:var(--accent-soft)}
 
 <article>
 <h3 class="line"><span><span class="org">JPMorgan Chase</span> <span class="where">· New York, NY</span></span></h3>
-<p class="line role"><strong>Lead Software Engineer (Vice President)</strong> <span class="when">· Feb 2025 – May 2026</span></p>
-<p class="line role"><strong>Software Engineer III (Associate)</strong> <span class="when">· Jan 2023 – Jan 2025</span></p>
+<p class="line role dated"><strong>Lead Software Engineer (Vice President)</strong> <span class="when">Feb 2025 – May 2026</span></p>
+<p class="line role dated"><strong>Software Engineer III (Associate)</strong> <span class="when">Jan 2023 – Jan 2025</span></p>
 <ul>
-<li>Built a multi-grid analytics workspace for server-side datasets of 100M+ rows, with React around a plain JavaScript grid. Primary frontend engineer in year one.</li>
+<li>Built and expanded a multi-grid analytics workspace for server-side datasets of 100M+ rows, with React around a plain JavaScript grid.</li>
 <li>Worked with users to build dashboards that fit their workflows. Built tools to explore, join, and pivot data across linked grids.</li>
 <li>Kept large grids responsive with virtualization, visible-row fetching over WebSockets, and client-side caching.</li>
-<li>Helped introduce AI-assisted development. Wrote reusable project instructions and UI component standards for coding agents.</li>
+<li>Used AI coding agents on the workspace with reusable project instructions and UI component standards.</li>
 </ul>
 </article>
 
 <article>
 <h3 class="line"><span><span class="org">OKG Tech</span> <span class="where">· Monsey, NY</span></span></h3>
-<p class="line role"><strong>Software Engineer</strong> <span class="when">· Mar 2022 – Dec 2022</span></p>
+<p class="line role dated"><strong>Software Engineer</strong> <span class="when">Mar 2022 – Dec 2022</span></p>
 <ul>
 <li>Updated a bus-ticketing system for a health-care center, with a React frontend and Node.js backend.</li>
 <li>Built a scheduling system for the same health-care center, also in React and Node.js.</li>
@@ -123,7 +123,7 @@ li::marker{color:var(--accent-soft)}
 
 <article>
 <h3 class="line"><span><span class="org">Yunshang Tea</span> <span class="where">· Zhejiang, China</span></span></h3>
-<p class="line role"><strong>Co-Founder</strong> <span class="when">· Sep 2015 – Nov 2021</span></p>
+<p class="line role dated"><strong>Co-Founder</strong> <span class="when">Sep 2015 – Nov 2021</span></p>
 <ul>
 <li>Managed retail and wholesale operations for a specialty tea business.</li>
 <li>Built database workflows for inventory, sales, and business operations.</li>
@@ -135,14 +135,14 @@ li::marker{color:var(--accent-soft)}
 <section>
 <h2>Selected Projects</h2>
 <article>
-<h3 class="line"><span><span class="org">Anyi Data</span> <span class="where">· <a href="https://anyi.tanji.systems">anyi.tanji.systems</a></span></span> <span class="when year">· 2026</span></h3>
+<h3 class="line dated"><span><span class="org">Anyi Data</span> <span class="where">· <a href="https://anyi.tanji.systems">anyi.tanji.systems</a></span></span> <span class="when year">2026</span></h3>
 <ul>
 <li>A local analytics workbench that pivots, filters and sorts large data sets from your own files or public datasets in the browser; rows never leave the computer.</li>
 <li>Designed and led its development with the help of AI coding agents: a vanilla JavaScript virtualized grid with DuckDB-WASM running pivots as SQL; optional AI questions send column metadata, never rows.</li>
 </ul>
 </article>
 <article>
-<h3 class="line"><span><span class="org">Ingrid</span> <span class="where">· <a href="https://ingrid.tanji.systems">ingrid.tanji.systems</a></span></span> <span class="when year">· 2026</span></h3>
+<h3 class="line dated"><span><span class="org">Ingrid</span> <span class="where">· <a href="https://ingrid.tanji.systems">ingrid.tanji.systems</a></span></span> <span class="when year">2026</span></h3>
 <ul>
 <li>Built this local-first grid app by hand in 2021. Rebuilt it in 2026 with a React shell and vanilla JavaScript editor core, with the help of AI coding agents, adding multi-device sync and subscription billing.</li>
 </ul>
