@@ -65,10 +65,10 @@ li::marker{color:var(--accent-soft)}
 @media print{
   body{font-size:9.3pt;line-height:1.3}
   main{max-width:none;padding:0}
-  header{padding-bottom:5pt;border-bottom-width:1.5pt}
+  header{padding-bottom:5pt;border-bottom-width:1.5pt;flex-wrap:nowrap;gap:.5rem 1.2rem}
   h1{font-size:19pt}
   .target{margin-top:1pt}
-  .contact{font-size:8.8pt;line-height:1.4}
+  .contact{font-size:8.8pt;line-height:1.4;white-space:nowrap}
   section{margin-top:8pt}
   h2{font-size:11.2pt;margin-bottom:3pt;padding-bottom:1.5pt}
   article + article{margin-top:5pt}
@@ -89,12 +89,12 @@ li::marker{color:var(--accent-soft)}
     <h1>Brian Merriman</h1>
     <p class="target">Senior Frontend Engineer | Data Interfaces &amp; AI-Assisted Development</p>
   </div>
-  <p class="contact">NYC area<br><a href="mailto:merriman.bt@gmail.com">merriman.bt@gmail.com</a> · <a href="tel:+19148886931">914-888-6931</a><br><a href="https://merriman.xyz">merriman.xyz</a> · <a href="https://github.com/merriman-xyz">github.com/merriman-xyz</a></p>
+  <p class="contact"><a href="mailto:merriman.bt@gmail.com">merriman.bt@gmail.com</a> · <a href="tel:+19148886931">914-888-6931</a> · NYC area<br><a href="https://merriman.xyz">merriman.xyz</a> · <a href="https://github.com/merriman-xyz">github.com/merriman-xyz</a></p>
 </header>
 
 <section>
 <h2>Professional Summary</h2>
-<p class="summary">I build tools that make complex data easier to work with. At JPMorgan Chase, I built and expanded the frontend of an analytics workspace for server-side datasets of 100M+ rows. I used AI coding agents on the workspace and wrote project instructions and UI standards for them.</p>
+<p class="summary">I build tools that make complex data easier to work with, from large analytics grids at JPMorgan Chase to local-first data apps of my own.</p>
 </section>
 
 <section>
@@ -105,10 +105,12 @@ li::marker{color:var(--accent-soft)}
 <p class="line role dated"><strong>Lead Software Engineer (Vice President)</strong> <span class="when">Feb 2025 – May 2026</span></p>
 <p class="line role dated"><strong>Software Engineer III (Associate)</strong> <span class="when">Jan 2023 – Jan 2025</span></p>
 <ul>
-<li>Built and expanded a multi-grid analytics workspace for server-side datasets of 100M+ rows, with React around a plain JavaScript grid.</li>
-<li>Worked with users to build dashboards that fit their workflows. Built tools to explore, join, and pivot data across linked grids.</li>
+<li>Led frontend implementation of a multi-grid analytics workspace for server-side datasets of 100M+ rows, with React around a plain JavaScript grid. Sole frontend engineer from MVP to release, primary frontend engineer after.</li>
+<li>Built the grid’s analysis features: selection, filtering, sorting, pivoting, slicing, custom columns, formatting, conditional styling, grid linking, charting (Plotly), and a CodeMirror formula and script editor.</li>
+<li>Worked with users to build dashboards that met their business needs, handled bug reports, and prioritized features.</li>
 <li>Kept large grids responsive with virtualization, visible-row fetching over WebSockets, and client-side caching.</li>
-<li>Used AI coding agents on the workspace with reusable project instructions and UI component standards.</li>
+<li>Built a UI component library and style guide for the workspace.</li>
+<li>Developed features with AI coding agents, using guardrails to keep them on the style guide.</li>
 </ul>
 </article>
 
@@ -116,8 +118,8 @@ li::marker{color:var(--accent-soft)}
 <h3 class="line"><span><span class="org">OKG Tech</span> <span class="where">· Monsey, NY</span></span></h3>
 <p class="line role dated"><strong>Software Engineer</strong> <span class="when">Mar 2022 – Dec 2022</span></p>
 <ul>
-<li>Updated a bus-ticketing system for a health-care center, with a React frontend and Node.js backend.</li>
-<li>Built a scheduling system for the same health-care center, also in React and Node.js.</li>
+<li>Rebuilt a bus-ticketing system for a health-care center as its sole engineer, with React, Node.js, and Microsoft SQL Server.</li>
+<li>Built an appointment scheduling system on top of eClinicalWorks, using the same stack.</li>
 </ul>
 </article>
 
@@ -137,14 +139,15 @@ li::marker{color:var(--accent-soft)}
 <article>
 <h3 class="line dated"><span><span class="org">Anyi Data</span> <span class="where">· <a href="https://anyi.tanji.systems">anyi.tanji.systems</a></span></span> <span class="when year">2026</span></h3>
 <ul>
-<li>A local analytics workbench that pivots, filters and sorts large data sets from your own files or public datasets in the browser; rows never leave the computer.</li>
-<li>Designed and led its development with the help of AI coding agents: a vanilla JavaScript virtualized grid with DuckDB-WASM running pivots as SQL; optional AI questions send column metadata, never rows.</li>
+<li>Local-first app for pivoting, filtering, and sorting large datasets in the browser.</li>
+<li>Built on a custom grid and DuckDB-WASM using AI coding agents. Users can ask AI questions about open datasets.</li>
 </ul>
 </article>
 <article>
 <h3 class="line dated"><span><span class="org">Ingrid</span> <span class="where">· <a href="https://ingrid.tanji.systems">ingrid.tanji.systems</a></span></span> <span class="when year">2026</span></h3>
 <ul>
-<li>Built this local-first grid app by hand in 2021. Rebuilt it in 2026 with a React shell and vanilla JavaScript editor core, with the help of AI coding agents, adding multi-device sync and subscription billing.</li>
+<li>Local-first app for organizing notes and data in nested grids, with multi-device sync and paid subscriptions.</li>
+<li>Built by hand in 2021. Rebuilt in 2026 using AI coding agents, with a React shell and vanilla JavaScript editor core.</li>
 </ul>
 </article>
 </section>
@@ -152,9 +155,9 @@ li::marker{color:var(--accent-soft)}
 <section>
 <h2>Skills</h2>
 <dl class="skills">
-<div><dt>Frontend</dt><dd>JavaScript, React, TypeScript (learning), Zustand, CodeMirror, HTML/CSS, Tailwind CSS, virtualized rendering</dd></div>
-<div><dt>UI/UX</dt><dd>Design systems, component libraries, data visualization, interaction design, rapid prototyping</dd></div>
-<div><dt>Data</dt><dd>Node.js, Express, REST APIs, WebSockets, SQL, DuckDB, SQLite, IndexedDB (Dexie)</dd></div>
+<div><dt>Frontend</dt><dd>JavaScript, React, TypeScript, Zustand, CodeMirror, HTML/CSS, Tailwind CSS, virtualized rendering</dd></div>
+<div><dt>UI/UX</dt><dd>Grid interaction design, data visualization (Plotly), design systems, component libraries, rapid prototyping</dd></div>
+<div><dt>Data</dt><dd>Node.js, Express, REST APIs, WebSockets, SQL, SQL Server, DuckDB, SQLite, IndexedDB (Dexie)</dd></div>
 <div><dt>Tools</dt><dd>Git, GitHub, Vite, npm, Chrome DevTools, Electron</dd></div>
 <div><dt>AI Dev</dt><dd>Claude Code, Codex, agentic development, context engineering, guardrails</dd></div>
 </dl>
